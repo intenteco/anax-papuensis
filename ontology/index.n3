@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/anax-papuensis> a eco:ArthropodSpecimen ;
+    dct:title "Anax papuensis (Australian Emperor)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/anax-papuensis#taxon> .

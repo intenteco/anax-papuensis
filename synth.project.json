@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "anax-papuensis",
+  "domain": "biosphere",
+  "work_packet": "TW-18",
+  "entity_iri": "https://ecopunk.org/entity/taxa/anax-papuensis",
+  "entry_source": "source/anax-papuensis.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
